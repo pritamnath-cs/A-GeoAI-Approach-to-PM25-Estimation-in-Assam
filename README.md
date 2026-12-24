@@ -141,7 +141,7 @@ Cross-city validation is also planned to investigate how well the models general
 
 ![PM2.5 Availability](results/results/Availability_of_pm2.5.png)
 
-![AOD vs PM2.5](results/results/aod_vs_pm2.5.png)
+![AOD vs PM2.5](results/results/aod_vs_pm25.png)
 
 ![Monthly PM2.5 Variation](results/results/monthly_variation.png)
 
