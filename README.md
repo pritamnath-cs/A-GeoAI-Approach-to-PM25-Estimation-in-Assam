@@ -125,7 +125,7 @@ Cross-city validation is also planned to investigate how well the models general
 - [x] XGBoost implementation and experimentation.
 - [x] Initial model evaluation.
 - [x] Final model comparison and cross-city validation.
-- [ ] Interactive map-based visualisation.
+
 
 ## Future Improvements
 
@@ -135,12 +135,25 @@ Cross-city validation is also planned to investigate how well the models general
 - Investigate methods to improve model generalisation.
 - Develop an interactive map-based interface for historical PM₂.₅ estimation.
 
-## Project Status
+## Project Results
 
-**Ongoing Academic Project**
+### Exploratory Data Analysis
 
-This project is being developed as part of an MSc Computer Science dissertation. The repository contains the data processing, exploratory analysis and machine learning experimentation notebooks. Further validation and geographical visualisation are planned as part of the ongoing work.
+![PM2.5 Availability](results/results/Availability_of_pm2.5.png)
 
+![AOD vs PM2.5](results/results/aod_vs_pm2.5.png)
+
+![Monthly PM2.5 Variation](results/results/monthly_variation.png)
+
+![Correlation Heatmap](results/results/correlation_heatmap1.png)
+
+![PM2.5 Across Four Cities](results/results/pm2.5_four_city.png)
+
+![Temperature vs PM2.5](results/results/temperature_vs_pm2.5.png)
+
+### Model Comparison
+
+![Model Comparison](results/results/model_comparison.png)
 ## Author
 
 **Pritam Nath**
