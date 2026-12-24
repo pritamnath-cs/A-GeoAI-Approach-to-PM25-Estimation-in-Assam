@@ -153,7 +153,7 @@ Cross-city validation is also planned to investigate how well the models general
 
 ### Model Comparison
 
-![Model Comparison](results/results/model_comparison.png)
+![Model Comparison](results/results/model_comparison_table.png)
 ## Author
 
 **Pritam Nath**
