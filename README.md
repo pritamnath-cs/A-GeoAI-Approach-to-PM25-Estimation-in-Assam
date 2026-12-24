@@ -94,14 +94,18 @@ Cross-city validation is also planned to investigate how well the models general
 
 ## Repository Structure
 
-```text
+A-GeoAI-Approach-to-PM25-Estimation-in-Assam/
+│
 ├── README.md
-└── notebooks/
-    ├── 01_data_processing_and_master_table.ipynb
-    ├── 02_random_forest.ipynb
-    ├── 03_random_forest_improvement.ipynb
-    └── 04_xgboost.ipynb
-```
+│
+└── results/
+    └── results/
+        ├── Availability_of_pm2.5.png
+        ├── aod_vs_pm2.5.png
+        ├── correlation_heatmap1.png
+        ├── monthly_variation.png
+        ├── pm2.5_four_city.png
+        └── temperature_vs_pm2.5.png
 
 ## Project Workflow
 
