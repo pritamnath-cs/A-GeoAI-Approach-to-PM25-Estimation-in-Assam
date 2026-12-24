@@ -154,6 +154,11 @@ Cross-city validation is also planned to investigate how well the models general
 ### Model Comparison
 
 ![Model Comparison](results/results/model_comparison_table.png)
+
+### Conclusion
+
+This project demonstrates the application of machine learning and geospatial data integration for PM₂.₅ estimation in selected cities of Assam. It combines ground-based air quality observations with satellite-derived and meteorological variables to investigate the potential of estimating PM₂.₅ concentrations in areas with limited monitoring coverage. It also shows the different model comparison and there performance. 
+
 ## Author
 
 **Pritam Nath**
