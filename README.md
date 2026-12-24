@@ -17,7 +17,7 @@ The primary focus is on developing machine learning models for PM₂.₅ estimat
 - Investigate relationships between PM₂.₅ and environmental factors.
 - Develop machine learning models for PM₂.₅ estimation.
 - Evaluate model performance and generalisation across different cities.
-- Explore an interactive map-based visualisation of historical PM₂.₅ estimates.
+
 
 ## Study Area
 
